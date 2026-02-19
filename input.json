@@ -1,0 +1,10 @@
+{
+  "broad_topic": "Transformer 在时间序列预测中的轻量化改进",
+  "research_style": "novelty_seeking",
+  "depth_level": "master",
+  "language": "zh",
+  "compute": "cuda",
+  "vram_gb": 24,
+  "max_runtime_minutes": 60,
+  "frameworks": ["pytorch", "numpy", "scikit-learn"]
+}

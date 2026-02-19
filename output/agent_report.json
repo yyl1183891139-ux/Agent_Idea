@@ -1,0 +1,32 @@
+{
+    "Title": "The Over-Parameterization Trap: Quantifying the Complexity-Utility Paradox in Real-World Social Science Applications",
+    "Abstract": "Despite the dominance of Deep Learning (DL) in benchmark leaderboards, its application in social science domains—such as predictive policing, educational forecasting, and clinical risk assessment—often yields marginal improvements or even performance degradation compared to simpler statistical models. This paper investigates the 'Complexity-Utility Paradox,' where increased model depth fails to translate into real-world efficacy. We hypothesize that the high-dimensional representations learned by DL models are inherently brittle when faced with the low signal-to-noise ratios and systemic distribution shifts characteristic of human-centric data. By systematically documenting negative results across three diverse domains, we identify common failure modes: over-calibration to historical biases, sensitivity to data sparsity, and the 'silent failure' of overconfident mispredictions. Our work provides a framework for 'Minimum Viable Complexity,' encouraging a shift from leaderboard-chasing to robustness-oriented model selection in applied AI.",
+    "Experiments": [
+        {
+            "Step": "Cross-Domain Benchmarking",
+            "Description": "Compare State-of-the-Art (SOTA) Transformers and Graph Neural Networks against traditional Gradient Boosted Trees (GBDT) and Logistic Regression on five real-world longitudinal datasets (e.g., COMPAS for recidivism, NHANES for health outcomes)."
+        },
+        {
+            "Step": "Robustness Stress Testing",
+            "Description": "Introduce synthetic 'real-world' perturbations, including temporal shifts (training on 2018 data, testing on 2023) and label noise (simulating human reporting errors), to measure the rate of performance decay across model architectures."
+        },
+        {
+            "Step": "Calibration and Uncertainty Audit",
+            "Description": "Calculate the Expected Calibration Error (ECE) and use Temperature Scaling to determine if DL models provide misleadingly high confidence scores during failure modes compared to simpler, more interpretable models."
+        },
+        {
+            "Step": "Complexity Ablation Study",
+            "Description": "Systematically reduce the parameter count and layer depth of DL models to identify the 'utility peak'—the point where model complexity begins to yield diminishing or negative returns in the presence of noisy, real-world features."
+        }
+    ],
+    "evaluation": {
+        "detailed_scores": {
+            "novelty": 8.5,
+            "technical_depth": 8.0,
+            "feasibility": 9.5,
+            "impact": 9.0
+        },
+        "total_score": 8.75,
+        "feedback": "This paper addresses a critical and timely issue: the diminishing returns of deep learning complexity in high-stakes social science domains. The 'Complexity-Utility Paradox' is a well-framed concept that challenges the current trend of over-parameterization. The experimental design is exceptionally robust, moving beyond simple accuracy to include temporal stress testing and calibration audits (ECE), which are vital for real-world deployment. The focus on 'Minimum Viable Complexity' provides a practical alternative to 'leaderboard-chasing.' While the technical methods (GBDT vs. Transformers) are standard, the systematic application to social science failure modes and the focus on negative results provide significant value to the community. The feasibility is high given the use of established datasets like COMPAS and NHANES."
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "Title": "I Can't Believe It's Not Better: Challenges in Applied Deep Learning",
+    "Abstract": "While deep learning (DL) has achieved unprecedented success on standardized benchmarks, its transition to real-world applications is often hindered by unforeseen failure modes and performance degradation. This study investigates the systematic gap between controlled research environments and dynamic deployment scenarios across diverse domains such as healthcare, robotics, and social sciences. We advocate for a 'slow science' approach, emphasizing the rigorous documentation of negative results and unexpected outcomes. By synthesizing failure patterns—including distribution shifts, safety vulnerabilities, and ethical misalignments—we identify universal fundamental issues within current empirical paradigms. Our work provides a framework for translating lessons across disciplines, aiming to foster the development of robust, reliable, and transparent AI systems that transcend benchmark-driven optimization.",
+    "Experiments": "To characterize the challenges of applied DL, we conducted three primary investigative tracks: 1) A meta-analysis of 'deployment-gap' metrics across 50+ published DL case studies in healthcare and robotics, quantifying the performance delta between validation sets and in-the-field operation. 2) Stress-testing of state-of-the-art models under 'distributional drift' scenarios, where we simulated sensor noise and demographic shifts to map the brittleness of standard architectures. 3) A cross-disciplinary survey of AI researchers to categorize the most prevalent 'hidden' failure modes that are often omitted from primary publications, revealing a high frequency of data leakage and reward hacking in real-world reinforcement learning and computer vision pipelines.",
+    "ai_evaluation": {
+        "scores": {
+            "novelty": 7,
+            "feasibility": 8,
+            "research_value": 9,
+            "writing": 9
+        },
+        "total_score": 8.25,
+        "feedback": "The paper addresses a critical and timely bottleneck in the AI field: the discrepancy between benchmark performance and real-world reliability. The 'slow science' perspective and the emphasis on documenting negative results are highly valuable for the maturity of the discipline. The experimental design is robust, combining quantitative meta-analysis with qualitative survey data to provide a holistic view of failure modes. While the individual technical challenges (e.g., distribution shift) are well-known, the synthesis across domains like healthcare and robotics provides significant research value. The writing is clear, engaging, and professional. To further strengthen the work, the proposed 'framework' needs to offer concrete, actionable mitigation strategies beyond just categorizing failures."
+    },
+    "final_score": 8.74,
+    "user_score": 9.06
+}

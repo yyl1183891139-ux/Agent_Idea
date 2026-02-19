@@ -1,0 +1,23 @@
+{
+    "Title": "I Can't Believe It's Not Better: Challenges in Applied Deep Learning",
+    "Abstract": "Despite the unprecedented success of Deep Learning (DL) in controlled benchmark environments, its transition to real-world applications reveals significant failure modes and practical limitations. This work explores the systemic challenges encountered during the deployment of DL across diverse disciplines, including healthcare, robotics, and the social sciences. We advocate for a 'slow science' paradigm that prioritizes the analysis of negative results and unexpected outcomes over traditional performance metrics. By synthesizing cross-disciplinary data on suboptimal performance, safety concerns, and ethical dilemmas, we identify fundamental theoretical and empirical gaps in current AI research. Our findings suggest that a culture of transparency regarding failure modes is essential for developing robust, reliable, and socially responsible AI models capable of operating in unpredictable, dynamic environments.",
+    "Experiments": [
+        "Meta-analysis of DL model performance decay during the transition from curated benchmarks to high-variance real-world datasets in healthcare and robotics.",
+        "Systematic documentation of common failure modes across multidisciplinary applications, focusing on distribution shifts and edge-case vulnerabilities.",
+        "Comparative study of reliability and safety metrics between standard DL architectures and those designed with robustness constraints.",
+        "Qualitative and quantitative assessment of ethical and fairness outcomes in DL deployments within the social sciences and education sectors.",
+        "Synthesis of cross-domain failure patterns to establish a universal taxonomy of deep learning limitations in applied contexts."
+    ],
+    "ai_evaluation": {
+        "scores": {
+            "novelty": 7,
+            "feasibility": 6,
+            "research_value": 8,
+            "writing": 9
+        },
+        "total_score": 7.5,
+        "feedback": "The paper provides a timely and critical perspective on the 'performance vs. reliability' gap in Deep Learning. Its strength lies in the 'slow science' paradigm and the cross-disciplinary meta-analysis of failure modes, which is highly valuable for real-world deployment. However, the scope is overly broad, covering healthcare, robotics, and social sciences simultaneously, which might lead to generalized conclusions rather than actionable technical insights. The feasibility of establishing a 'universal taxonomy' across such diverse domains is also a concern. The writing is excellent and the critique of the current benchmark-driven culture is well-articulated."
+    },
+    "final_score": 8.48,
+    "user_score": 9.13
+}
