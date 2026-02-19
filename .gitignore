@@ -1,0 +1,30 @@
+# --- 敏感隐私文件 (最重要) ---
+.env
+*.env
+auth.json
+
+# --- Python 相关 ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- 编译器/IDE 相关 (PyCharm) ---
+.idea/
+*.iml
+*.iws
+
+# --- 系统文件 ---
+.DS_Store
+Thumbs.db
+
+# --- 项目产出物 ---
+pdf_cache/
+qdrant_fulltext_db/
+output/
+*.log
