@@ -1,0 +1,1 @@
+仓库中的pdf_cache/ qdrant_fulltext_db/仅作示例
